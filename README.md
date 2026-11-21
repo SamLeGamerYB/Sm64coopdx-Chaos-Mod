@@ -70,6 +70,7 @@ Easy
 
 ## All the events
 ```
+- Super Speed (Makes the player move faster)
 - Invisible Mario (Makes the player invisible)
 - Reverse Control (Reverses all stick movement)
 - Low Gravity (Player will be in low gravity)
@@ -90,6 +91,7 @@ Easy
 - High Gravity (Player will be in high gravity)
 - Ice Physics (Makes all the floors slippery, like ice)
 - Super Speed (Player will be faster)
+- Boing-Boing (Makes the player jump 
 - Snail (Player will move slower)
 - /tp ~ ~100 ~ (Player will be teleported high in the sky)
 - Random Gravity (Makes the direction of gravity change temporarily)
@@ -100,9 +102,12 @@ Easy
 - Water VS Lava (Makes the lava and water change position)
 - Random inputs (Makes every input random)
 - Kifflom! (Makes every sound effect "Kifflom")
+- Peaceful (If the player kills or demaged and entity, the player will die)
 - Mute (Makes the game's music stop)
 - First Person (Makes the player's camera into Mario's head)
 - Coin Magnet (Makes the player a coin magnet)
+
+
 ```
 \* = Could cause an epileptic seizure
 
