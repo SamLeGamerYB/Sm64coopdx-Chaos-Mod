@@ -56,6 +56,10 @@ coop.map
 It's allowing people in the Twitch chat to vote by typing numbers from 1 to 4 and then from 5 to 8 to affect the effect. The number of the effect wanted is shown on the HUD.
 
 ### How to use Twitch Integration?
+
+**DO NOT SHOW YOUR LOGIN DETAILS ON LIVE**
+**WHEN SETTING UP TWITCH INTEGRATION, HIDE THE SCREEN**
+
 Easy
 1. Complete the [installation guide](#Installation)
 3. Open the game
