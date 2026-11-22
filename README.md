@@ -3,9 +3,7 @@
 
 ### !! [SM64COOPDX Https](https://github.com/SamLeGamerYB/sm64coopdx-https) is required !!
 
-**THIS MOD IS MEANT FOR SINGLEPLAYER ONLY, MULTIPLAYERS ARE UNTESTED AND REALLY BUGGY**
-
-**Installing this mod will modifiy the gamefiles to have access to websocket** (This will do nothing for you execpt helping other modders)
+**This mod is meant for singleplayer only. If you play multiplayers, everyone will get their own effect and effects are not shared.**
 
 [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N6C026X3OU)
 
@@ -60,13 +58,14 @@ It's allowing people in the Twitch chat to vote by typing numbers from 1 to 4 an
 **DO NOT SHOW YOUR LOGIN DETAILS ON LIVE**
 **WHEN SETTING UP TWITCH INTEGRATION, HIDE THE SCREEN**
 
-Easy
+It's easy
 1. Complete the [installation guide](#Installation)
 3. Open the game
 4. Load a save
-5. When loaded in, go into the [settings](#Settings) and press "Use OAuth" to log-in.
-6. This will open the navigator (Log-in if you are not), then press accept.
-7. Go back to sm64coopdx, close the menu and play the game, voilà!
+5. When loaded in, go into the [settings](#Settings) and press "Unable Twitch Integration" to log-in.
+6. This will open the navigator (Log-in if you are not), then press activate. (If an error is shown, refresh the page and retry)
+7. Click "Authorized"
+8. Go back to sm64coopdx, close the menu and play the game, voilà!
 
 ## All the events
 ```
