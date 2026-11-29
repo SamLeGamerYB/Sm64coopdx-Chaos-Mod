@@ -29,7 +29,7 @@ D-pad Right: Disable the mod
 3. Unzip them and place them in the folder ``[SM64COOPDX]`` (Root of the .exe)
 It should look like this:
 ```
-sm64coopdx.exe
+sm64coopdx.exe                 /-Textures
 coopdx_updater.exe            /- main.lua
 mods -------- TwitchChaosMod <
 discord_game_sdk.dll          \- readme.txt
@@ -61,7 +61,7 @@ It's allowing people in the Twitch chat to vote by typing numbers from 1 to 4 an
 It's easy
 1. Complete the [installation guide](#Installation)
 3. Open the game
-4. Load a save
+4. Load a save (empty or not)
 5. When loaded in, go into the [settings](#Settings) and press "Unable Twitch Integration" to log-in.
 6. This will open the navigator (Log-in if you are not), then press activate. (If an error is shown, refresh the page and retry)
 7. Click "Authorized"
@@ -69,42 +69,49 @@ It's easy
 
 ## All the events
 ```
-- Super Speed (Makes the player move faster)
-- Invisible Mario (Makes the player invisible)
-- Reverse Control (Reverses all stick movement)
-- Low Gravity (Player will be in low gravity)
-- Big Mario (Makes the player 2x his size; hitboxes are affected too)
-- Tiny Mario (Makes the player 0.5x his size; hitboxes are affected too)
-- Random Teleport (Makes the player teleport in a random location) [1 TP]
-- Kill streak (The player needs to kill any mob under 10 seconds until the event ends)
-- No-hit (The player has one HP and cannot heal back until the timer ends)
-- Immortality (Makes the player immune to any damage; things that one-shot you keep killing you)
-- Swimming (Makes Mario swim in the air; the oxygen meter is present)
-- Ad-break! (Makes an ad about my YouTube channel at the bottom of the screen)
-- Bad Apple (Makes the game black and white)
-- *Random (Makes the game's textures and music completely random)
-- 2x More Chaos (Makes the chaos come two times faster)
-- What is happening? (Makes all the active effects invisible)
-- -1 star (Makes a collected star go back to its original place)
-- +1 star (Makes the player collect one random star from any level)
-- High Gravity (Player will be in high gravity)
-- Ice Physics (Makes all the floors slippery, like ice)
-- Super Speed (Player will be faster)
-- Boing-Boing (Makes the player jump 
-- Snail (Player will move slower)
-- /tp ~ ~100 ~ (Player will be teleported high in the sky)
-- Random Gravity (Makes the direction of gravity change temporarily)
-- Suicide (Player dies)
-- I see you (Makes every hostile mob target you and want you dead)
-- *4K (Makes the game's quality horrible)
-- Longer events (Makes the events last two times longer)
-- Water VS Lava (Makes the lava and water change position)
-- Random inputs (Makes every input random)
-- Kifflom! (Makes every sound effect "Kifflom")
-- Peaceful (If the player kills or demaged and entity, the player will die)
-- Mute (Makes the game's music stop)
-- First Person (Makes the player's camera into Mario's head)
-- Coin Magnet (Makes the player a coin magnet)
+- Big Mario (Makes Mario 1.5X bigger)
+- Tiny Mario (Makes Mario 0.5X bigger)
+- Low Gravity (Makes Mario floats)
+- High Gravity (Makes Mario fall faster in the air)
+- Reverse Controls (Makes mouvement contrôl reverse)
+- Ice Physics (Makes all the floors slippery)
+- Super Speed (Makes Mario super fast)
+- 2x More Chaos (Makes the timer between event 2 times faster)
+- What Is Happening? (Hide the active events and the up-commings one)
+- *Random (Randomize textures)
+- Invisible Mario (Makes Mario invisible)
+- Peaceful (If Mario kills any mob, Mario will die)
+- Burn (Makes Mario burn)
+- Boing-Boing (Makes Mario jump non-stop)
+- Kill Streak (Kill any mob under 10 seconds or Mario will die)
+- No-Hit (Makes Mario 1HP, Not healable)
+- Immortality (Mario Mario invincible to everything, except to death zones)
+- Swimming (Makes Mario swim in the air)
+- Random TP (Teleport Mario in a random place, random world, random position)
+- Random Inputs (Randomize every imputs)
+- Snail (Makes Mario slower)
+- Coins Magnet (Makes coins attracted to Mario)
+- Random FOV (Make the FOV random)
+- First Person (Makes the game in the first person)
+- -1 Star (Remove a randomly collected star)
+- +1 Star (Give a random uncollected star)
+- Ad-break! (Makes an add to my Youtube Channel)
+- *Bad Apple (Makes the game in black & white)
+- /tp ~ ~100 ~ (Teleport Mario in the sky)
+- Suicide (Kills Mario)
+- I See You (If any mob sees Mario, Mario have 3 seconds do be out of sight or he will die)
+- *4K (Makes the game pixelated) NEED TO TEST
+- Longer Event (Makes the up-comming events 2 times longer)
+- Water VS Lava (Replace position between Lava and Water)
+- Kifflom! (Replace every sound effect with the 'Kifflom' sound effect, Audio from GTA V)
+- Mute (No more audio from the game)
+- No Chaos (Disable the mod temporarly)
+- *Flashbang (Flash your screen in white)
+- DVD Screen Saver (Put the DVD screen saver in-game)
+- I Need Glasses (Blur the hole screen)
+- *Jumpscare (Play a randomly selected Jumpscare)
+- Fake Crash (Makes the player think the game crashed)
+- Pause (Pause the game)
 
 
 ```
@@ -112,11 +119,13 @@ It's easy
 
 ## Information
 
-I don't know how to code, so this mod has been created by ChatGPT (Sorry)
+-ChatGPT helped me to fix things.
 
-**Windows** (Windows 8, Windows 10 and Windows 11) **only** so far
+-**Windows** (Windows 8, Windows 10 and Windows 11) **only** so far
 
-If you want to add a new event [click here](https://github.com/SamLeGamerYB/Sm64coopdx-Chaos-Mod/issues/new?labels=Event%20Req.)
+-If you want to add a new event [click here](https://github.com/SamLeGamerYB/Sm64coopdx-Chaos-Mod/issues/new?labels=Event%20Req.)
+
+-Inspirations for events has been taken from: "[The Chaos Mod: Five Nights At Freddy's Security Breach](https://gamebanana.com/mods/416252)", "[Chaos Mod V: Grand Theft Auto V](https://www.gta5-mods.com/scripts/chaos-mod-v)" and "[SMO Crowd Control: Super Mario Odyssey](https://gamebanana.com/mods/730090)"
 
 ## TO-DO
 
